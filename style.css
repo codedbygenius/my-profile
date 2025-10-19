@@ -1,74 +1,83 @@
+/* Color Palette Changes:
+* Main Background (body): #1A2E44 (Dark Navy)
+* Container Background (.g-container): #2A405A (Slate Blue)
+* Card Background (.g-card): #4A5D77 (Cool Grey)
+* Accent/Primary Color (Headings/Button Hover/Icon Hover): #00BFFF (Deep Sky Blue)
+* Text Color: #E0E0E0 (Light Grey/Off-White)
+* Button Background: #008CBA (Cerulean Blue)
+*/
+/* line-height: 75%; */
 
 
-
-.k_heading {
+.g_heading {
   /* font-family: 'Encode Sans Semi Condensed', sans-serif; */
   font-family: 'Arima', cursive;
   font-size: 60px;
   letter-spacing: 10;
   line-height: 10%;
-  color: #EFAF41;
+  color: #00BFFF; /* Accent Blue */
 }
 
-
-
-.k_subheading {
-  color: #EFAF41;
+.g_subheading {
+  color: #00BFFF; /* Accent Blue */
   font-size: 23px;
   letter-spacing: 10;
   line-height: 20%;
   margin: 15px;
   padding-bottom: 10px;
 }
-.k-container {
-  background-color:#DAD4F1;
+.g-container {
+  background-color: #2A405A; /* Slate Blue */
   margin: 0 15%;
 }
 
 @media only screen and (max-width: 667px) {
-  .k-container {
+  .g-container {
     margin: 0 5%;
   }
-  .k_heading {
+  .g_heading {
     font-size: 50px;
   }
 }
 
-.k-card{
-  background-color: #F7D4F2;
-  color: #5c0099;
+.g-card{
+  background-color: #4A5D77; /* Cool Grey */
+  color: #E0E0E0; /* Light Text Color */
   padding: 17px;
   border-radius: 7px;
-  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+  box-shadow: 0 10px 30px rgba(0,0,0,.3); /* Slightly darker shadow for contrast */
   margin: 10px auto;
 }
 body {
-  background-color: #e0dbf5;
+  background-color: #1A2E44; /* Dark Navy Background */
   font-family:'Encode Sans Semi Condensed', sans-serif;
   font-size: 18px;
   font-weight: 499;
   line-height: 30px;
   text-align: center;
+  color: #E0E0E0; /* Global text color for better readability on dark background */
 }
+/* IMPORTANT: I added 'color: #E0E0E0;' to the body style so all text is readable on the dark background. */
+
 
 .pp {
   border-radius: 50%;
   width: 200px;
   height: 200px;
-  background-image: url("images/kiklicoding.png");
+  background-image: url("images/geniuscoding.png");
   background-size: cover;
   margin-left: auto;
   margin-right: auto;
 }
 .pp:hover {
-  background-image: url("images/kiki_1.jpg");
+  background-image: url("images/Genius1.png");
   background-size: cover;
   transition: 0.8s ease-in-out;
 }
 
 .button {
-  background-color: #42047e;
-  color: #DAD4F1;
+  background-color: #008CBA; /* Cerulean Blue Button */
+  color: #FFFFFF; /* White Text */
   padding: 7px 17px;
   text-align: center;
   text-decoration: none;
@@ -79,9 +88,9 @@ body {
 }
 
 .button:hover {
-  opacity: 0.8;
-  background-color: #EFAF41;
-  color: #5c0099;
+  opacity: 0.9;
+  background-color: #00BFFF; /* Brighter Accent Blue on Hover */
+  color: #1A2E44; /* Dark Text on Hover */
   transition: 0.7s ease-in-out;
   font-weight: 400;
 }
@@ -95,16 +104,16 @@ ul {
   list-style: none;
   letter-spacing: 15px;
   font-size: 23px;
-  color: #5c0099;
+  color: #E0E0E0; /* Light Grey Icon Color */
 }
 
 .icon:hover {
-
-  color: #EFAF41;
+  color: #00BFFF; /* Accent Blue on Hover */
   transition: 0.7s ease-in-out;
   font-weight: 400;
 }
 
 a {
   text-decoration: none;
+  color: #E0E0E0;
 }
